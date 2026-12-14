@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Veena & Abhilash</title>
+<meta name="description" content="Wedding invitation · Veena & Abhilash · 20 December 2026 · Davanagere">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Noto+Serif+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: rich, festive, auspicious — the bride's Kanchipuram wedding saree.
+   IDEA: the invitation is woven: magenta silk body, parrot-green border with a temple korvai, gold zari buttas; it unfolds at a touch.
+   PICTURE: two folded silk panels with zari borders and a pallu medallion that part to reveal the names; zari stripes and temple borders run through the page.
+   COLOUR and TYPE: rani magenta, parrot green, zari gold, cream; Great Vibes names, Cinzel labels, Lora text, Noto Serif Kannada.
+   LAYOUT: unfold → silk hero → blessing → couple → events + countdown → venue → invited by, mallige shower, share. */
+:root{color-scheme:light only;--mag:#a3124c;--mag2:#7d0c39;--grn:#0f6e3a;--grn2:#0a5229;--zari:#e8b84a;--zari2:#f6d98a;--cream:#fff4dc;--cream2:#fbe9c4;--ink:#3a1424;--soft:#6e4252}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--cream)}
+body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.65 'Lora',Georgia,serif;overflow-x:clip}
+body.kn{font-family:'Noto Serif Kannada',serif;font-size:16px;line-height:1.85}
+body.kn .en,body:not(.kn) .kn{display:none}
+body.folded{overflow:hidden}
+:focus-visible{outline:2px solid var(--zari);outline-offset:3px}
+.band{position:relative;padding:clamp(56px,9vw,100px) 20px;text-align:center}
+.wrap{position:relative;max-width:760px;margin:0 auto}
+.lbl{font:600 13px 'Cinzel',serif;letter-spacing:.24em;color:var(--grn);margin:0 0 10px}
+body.kn .lbl{font:700 15px 'Noto Serif Kannada',serif;letter-spacing:0}
+h2{font:400 clamp(46px,8vw,62px)/1.1 'Great Vibes',cursive;color:var(--mag);margin:0 0 12px}
+body.kn h2{font:700 clamp(24px,5vw,32px)/1.5 'Noto Serif Kannada',serif}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border:2px solid var(--zari);border-radius:4px;background:transparent;color:var(--mag);font:600 13px 'Cinzel',serif;letter-spacing:.16em;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}
+body.kn .btn{font:700 14px 'Noto Serif Kannada',serif;letter-spacing:0}
+.btn:hover{background:var(--cream2)}
+.btn.fill{background:var(--mag);color:var(--zari2)}
+.btn.fill:hover{background:var(--mag2)}
+.bord{display:block;width:100%;height:34px}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+<noscript><style>.fold{display:none}body.folded{overflow:auto}</style></noscript>
+</head>
+<body class="folded">
+<div id="fx" aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:70;overflow:hidden"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<pattern id="temple" width="24" height="34" patternUnits="userSpaceOnUse">
+<rect width="24" height="34" fill="#0f6e3a"/>
+<rect y="0" width="24" height="4" fill="#e8b84a"/><rect y="30" width="24" height="4" fill="#e8b84a"/>
+<path d="M0 30 L12 8 L24 30Z" fill="#e8b84a"/><path d="M5 30 L12 17 L19 30Z" fill="#a3124c"/><circle cx="12" cy="6" r="1.6" fill="#e8b84a"/>
+</pattern>
+<pattern id="templeD" width="24" height="34" patternUnits="userSpaceOnUse">
+<rect width="24" height="34" fill="#0f6e3a"/>
+<rect y="0" width="24" height="4" fill="#e8b84a"/><rect y="30" width="24" height="4" fill="#e8b84a"/>
+<path d="M0 4 L12 26 L24 4Z" fill="#e8b84a"/><path d="M5 4 L12 17 L19 4Z" fill="#a3124c"/><circle cx="12" cy="28" r="1.6" fill="#e8b84a"/>
+</pattern>
+<pattern id="butta" width="56" height="64" patternUnits="userSpaceOnUse">
+<rect width="56" height="64" fill="#a3124c"/>
+<path d="M14 22 C6 20 6 10 12 7 C17 5 20 9 18 13 C16 16 13 15 13 13" fill="none" stroke="#e8b84a" stroke-width="1.1" opacity=".55"/>
+<path d="M42 54 C34 52 34 42 40 39 C45 37 48 41 46 45 C44 48 41 47 41 45" fill="none" stroke="#e8b84a" stroke-width="1.1" opacity=".55"/>
+<circle cx="42" cy="14" r="1.6" fill="#e8b84a" opacity=".6"/><circle cx="14" cy="46" r="1.6" fill="#e8b84a" opacity=".6"/>
+</pattern>
+<pattern id="buttaG" width="56" height="64" patternUnits="userSpaceOnUse">
+<rect width="56" height="64" fill="#fff4dc"/>
+<path d="M14 22 C6 20 6 10 12 7 C17 5 20 9 18 13 C16 16 13 15 13 13" fill="none" stroke="#c99a2e" stroke-width="1" opacity=".35"/>
+<path d="M42 54 C34 52 34 42 40 39 C45 37 48 41 46 45 C44 48 41 47 41 45" fill="none" stroke="#c99a2e" stroke-width="1" opacity=".35"/>
+</pattern>
+<symbol id="peacock" viewBox="0 0 80 60"><g fill="none" stroke="#e8b84a" stroke-width="1.3"><path d="M30 50 C20 46 18 34 26 28 C30 25 34 26 36 30"/><path d="M36 30 C36 22 40 16 46 14 C44 18 44 22 46 24"/><circle cx="47" cy="13" r="2" fill="#e8b84a"/><path d="M47 11 L50 6 M47 11 L46 5 M47 11 L44 6"/><path d="M30 50 C44 56 62 52 74 40 C64 40 56 44 50 48"/><path d="M50 48 C60 38 64 28 62 18 C56 26 52 34 50 42"/><circle cx="66" cy="42" r="2.6"/><circle cx="60" cy="24" r="2.6"/></g></symbol>
+</defs>
+</svg>
+
+<!-- FOLDED SILK -->
+<style>
+.fold{position:fixed;inset:0;z-index:60;display:flex;perspective:1600px}
+.fold.open{pointer-events:none}
+.pan{position:relative;flex:1;height:100%;overflow:hidden;transition:transform 1.5s cubic-bezier(.65,0,.25,1),opacity .6s ease 1.1s}
+.pan.l{transform-origin:left center}.pan.r{transform-origin:right center}
+.fold.open .pan.l{transform:translateX(-100%) skewY(-4deg)}
+.fold.open .pan.r{transform:translateX(100%) skewY(4deg)}
+.fold.open .pan{opacity:0}
+.pan svg{position:absolute;inset:0;width:100%;height:100%}
+.pan::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.0) 0%,rgba(255,255,255,.12) 45%,rgba(0,0,0,.18) 100%);pointer-events:none}
+.pan.r::after{background:linear-gradient(270deg,rgba(255,255,255,.0) 0%,rgba(255,255,255,.12) 45%,rgba(0,0,0,.18) 100%)}
+.med{position:absolute;left:50%;top:50%;z-index:2;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:14px;transition:opacity .5s}
+.fold.open .med{opacity:0}
+.medb{width:min(190px,48vw);aspect-ratio:1;border-radius:50%;padding:0;border:0;background:none;cursor:pointer;animation:breathe 3s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.04)}}
+.medb svg{display:block;width:100%;height:100%}
+.med p{margin:0;font:600 13px 'Cinzel','Noto Serif Kannada',serif;letter-spacing:.24em;color:var(--zari2);text-shadow:0 1px 2px rgba(0,0,0,.4);white-space:nowrap}
+body.kn .med p{letter-spacing:0;font-size:15px}
+</style>
+<div class="fold" id="fold">
+<div class="pan l"><svg aria-hidden="true" preserveAspectRatio="none"><rect width="100%" height="100%" fill="url(#butta)"/><rect x="0" y="0" width="34" height="100%" fill="url(#temple)" transform="rotate(0)"/><rect x="34" width="6" height="100%" fill="#e8b84a"/><rect x="44" width="2" height="100%" fill="#e8b84a"/></svg></div>
+<div class="pan r"><svg aria-hidden="true" preserveAspectRatio="none"><rect width="100%" height="100%" fill="url(#butta)"/><rect x="100%" y="0" width="34" height="100%" fill="url(#temple)" transform="translate(-34 0)"/><rect x="100%" width="6" height="100%" fill="#e8b84a" transform="translate(-40 0)"/><rect x="100%" width="2" height="100%" fill="#e8b84a" transform="translate(-46 0)"/></svg></div>
+<div class="med">
+<button class="medb" type="button" id="open" aria-label="Unfold the invitation">
+<svg viewBox="-100 -100 200 200" aria-hidden="true">
+<circle r="96" fill="#0f6e3a" stroke="#e8b84a" stroke-width="4"/>
+<circle r="86" fill="none" stroke="#e8b84a" stroke-width="1.4" stroke-dasharray="3 5"/>
+<circle r="72" fill="#a3124c" stroke="#e8b84a" stroke-width="2"/>
+<g fill="#e8b84a"><path d="M0 -92 L5 -82 L0 -76 L-5 -82Z"/><path d="M0 92 L5 82 L0 76 L-5 82Z"/><path d="M-92 0 L-82 5 L-76 0 L-82 -5Z"/><path d="M92 0 L82 5 L76 0 L82 -5Z"/></g>
+<text y="12" text-anchor="middle" font-family="'Great Vibes', cursive" font-size="44" fill="#f6d98a">V &amp; A</text>
+<text y="40" text-anchor="middle" font-family="Cinzel, serif" font-size="9" letter-spacing="2.5" fill="#f6d98a">20 · XII · 2026</text>
+</svg>
+</button>
+<p><span class="en">TAP TO UNFOLD</span><span class="kn">ತೆರೆಯಲು ಸ್ಪರ್ಶಿಸಿ</span></p>
+</div>
+</div>
+
+<style>
+.lang{position:fixed;top:12px;right:12px;z-index:65;display:flex;border:2px solid var(--zari);border-radius:4px;overflow:hidden;background:var(--cream)}
+.lang button{min-height:40px;min-width:56px;padding:0 14px;border:0;background:none;color:var(--mag);font:600 13px 'Cinzel','Noto Serif Kannada',serif;letter-spacing:.1em;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--mag);color:var(--zari2)}
+</style>
+<div class="lang" role="group" aria-label="Language">
+<button type="button" id="bEn" aria-pressed="true">EN</button>
+<button type="button" id="bKn" aria-pressed="false">ಕನ್ನಡ</button>
+</div>
+
+<!-- HERO -->
+<style>
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 20px 70px;text-align:center;color:var(--cream);overflow:hidden}
+.hero>.bg{position:absolute;inset:0;width:100%;height:100%}
+.hero .side{position:absolute;top:0;bottom:0;width:34px;height:100%}
+.hero .side.l{left:0}.hero .side.r{right:0}
+.hero .in{position:relative;display:flex;flex-direction:column;align-items:center}
+.om{margin:0;font:600 12px 'Cinzel',serif;letter-spacing:.24em;color:var(--zari2)}
+body.kn .om{font:600 14px 'Noto Serif Kannada',serif;letter-spacing:0}
+.pk{width:min(220px,58vw);height:auto;margin:16px 0 6px}
+.inv{margin:4px 0 0;font:italic 400 17px 'Lora',serif;color:#f7dbe5}
+body.kn .inv{font:400 14px 'Noto Serif Kannada',serif}
+.nm{margin:6px 0 0;font:400 clamp(64px,17vw,108px)/1 'Great Vibes',cursive;color:var(--zari2);text-shadow:0 2px 0 rgba(0,0,0,.18)}
+body.kn .nm{font:700 clamp(32px,8vw,52px)/1.4 'Noto Serif Kannada',serif}
+.nm .w{display:block;font:600 clamp(13px,3vw,16px)/2.4 'Cinzel',serif;letter-spacing:.32em;color:var(--cream)}
+body.kn .nm .w{font:700 17px/2 'Noto Serif Kannada',serif;letter-spacing:0}
+.zr{display:block;width:220px;height:14px;margin:18px auto 0}
+.hd{margin:10px 0 0;font:600 15px 'Cinzel',serif;letter-spacing:.22em;color:var(--cream);white-space:nowrap}
+body.kn .hd{font:700 15px 'Noto Serif Kannada',serif;letter-spacing:0}
+.hero .rise{opacity:0;transform:translateY(14px);transition:opacity 1.2s ease .8s,transform 1.2s ease .8s}
+body.opened .hero .rise{opacity:1;transform:none}
+</style>
+<header class="hero">
+<svg class="bg" aria-hidden="true"><rect width="100%" height="100%" fill="url(#butta)"/></svg>
+<svg class="side l" aria-hidden="true"><rect width="100%" height="100%" fill="url(#temple)"/></svg>
+<svg class="side r" aria-hidden="true"><rect width="100%" height="100%" fill="url(#temple)"/></svg>
+<div class="in">
+<p class="om rise"><span class="en">॥ SRI BASAVESHWARA PRASANNA ॥</span><span class="kn">॥ ಶ್ರೀ ಬಸವೇಶ್ವರ ಪ್ರಸನ್ನ ॥</span></p>
+<svg class="pk rise" viewBox="0 0 220 70" aria-hidden="true"><use href="#peacock" x="0" y="5" width="80" height="60"/><use href="#peacock" x="140" y="5" width="80" height="60" transform="translate(360 0) scale(-1 1)"/><g fill="none" stroke="#e8b84a" stroke-width="1.4"><path d="M110 12 C120 24 120 40 110 54 C100 40 100 24 110 12Z"/><path d="M110 54 C96 50 88 40 86 30 C98 32 106 42 110 54Z"/><path d="M110 54 C124 50 132 40 134 30 C122 32 114 42 110 54Z"/></g><circle cx="110" cy="62" r="3" fill="#e8b84a"/></svg>
+<p class="inv rise"><span class="en">with the blessings of our elders, we invite you to the wedding of</span><span class="kn">ಹಿರಿಯರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ ಜರುಗುವ ವಿವಾಹ ಮಹೋತ್ಸವ</span></p>
+<h1 class="nm rise"><span class="en">Veena</span><span class="kn">ಚಿ॥ಕು॥ಸೌ॥ ವೀಣಾ</span><span class="w"><span class="en">WEDS</span><span class="kn">ಜೊತೆ</span></span><span class="en">Abhilash</span><span class="kn">ಚಿ॥ರಾ॥ ಅಭಿಲಾಷ</span></h1>
+<svg class="zr rise" viewBox="0 0 220 14" aria-hidden="true"><path d="M0 7H90M130 7H220" stroke="#e8b84a" stroke-width="1.4"/><path d="M110 1 L118 7 L110 13 L102 7Z" fill="#e8b84a"/><circle cx="96" cy="7" r="2" fill="#e8b84a"/><circle cx="124" cy="7" r="2" fill="#e8b84a"/></svg>
+<p class="hd rise">20 · XII · 2026 &nbsp;·&nbsp; <span class="en">DAVANAGERE</span><span class="kn">ದಾವಣಗೆರೆ</span></p>
+</div>
+</header>
+<svg class="bord" aria-hidden="true"><rect width="100%" height="34" fill="url(#templeD)"/></svg>
+
+<!-- BLESSING -->
+<style>
+.cream{background:var(--cream)}
+.cream>.bg{position:absolute;inset:0;width:100%;height:100%}
+.bless .t{max-width:600px;margin:0 auto;font-size:20px}
+body.kn .bless .t{font-size:16px}
+.bless b{font-weight:500;color:var(--mag)}
+.zd{display:block;width:200px;height:14px;margin:22px auto 0}
+</style>
+<section class="band cream bless">
+<svg class="bg" aria-hidden="true"><rect width="100%" height="100%" fill="url(#buttaG)"/></svg>
+<div class="wrap rv">
+<p class="lbl"><span class="en">WITH THE BLESSINGS OF OUR ELDERS</span><span class="kn">ಹಿರಿಯರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ</span></p>
+<p class="t"><span class="en"><b>Late Smt. Mahadevamma &amp; Late Sri Basappa Doddahalappa Nandigavi</b><br>the Nandigavi family joyfully invites you and your family to the wedding of our beloved daughter.</span><span class="kn">ನಮ್ಮ ಪೂಜ್ಯ ಮಾತಾ-ಪಿತೃಗಳಾದ<br><b>ದಿ॥ ಶ್ರೀಮತಿ ಮಹದೇವಮ್ಮ ದಿ॥ ಶ್ರೀ ಬಸಪ್ಪ ದೊಡ್ಡಹಾಲಪ್ಪ ನಂದಿಗಾವಿ</b><br>ಇವರ ಕೃಪಾಶೀರ್ವಾದಗಳೊಂದಿಗೆ ಜರುಗುವ ನಂದಿಗಾವಿ ಬಂಧುಗಳ ವಿವಾಹ ಮಹೋತ್ಸವಕ್ಕೆ ತಮ್ಮನ್ನು ಕುಟುಂಬ ಸಮೇತ ಆದರದಿಂದ ಆಮಂತ್ರಿಸುತ್ತೇವೆ.</span></p>
+<svg class="zd" viewBox="0 0 200 14" aria-hidden="true"><path d="M0 7H82M118 7H200" stroke="#c99a2e" stroke-width="1.2"/><path d="M100 1 L108 7 L100 13 L92 7Z" fill="#a3124c"/><circle cx="86" cy="7" r="2" fill="#0f6e3a"/><circle cx="114" cy="7" r="2" fill="#0f6e3a"/></svg>
+</div>
+</section>
+
+<!-- COUPLE -->
+<style>
+.pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:18px;align-items:center;margin-top:24px}
+.pc{position:relative;overflow:hidden;padding:44px 20px 38px;background:var(--mag);color:var(--cream);border-radius:10px;border:3px solid var(--zari)}
+.pc .tb{position:absolute;left:0;right:0;width:100%;height:20px}
+.pc .tb.t{top:0}.pc .tb.b{bottom:0;transform:scaleY(-1)}
+.pc h3{position:relative;margin:0;font:400 clamp(50px,9vw,62px)/1.1 'Great Vibes',cursive;color:var(--zari2)}
+body.kn .pc h3{font:700 23px/1.6 'Noto Serif Kannada',serif}
+.pc .dg{position:relative;margin:2px 0 10px;font:600 12px 'Cinzel',serif;letter-spacing:.16em;color:var(--cream)}
+.pc p{position:relative;margin:0;font-size:16px;color:#f7dbe5;line-height:1.5}
+body.kn .pc p{font-size:14px;line-height:1.8}
+.amp{font:400 64px 'Great Vibes',cursive;color:var(--grn)}
+@media(max-width:620px){.pair{grid-template-columns:minmax(0,1fr);gap:20px}.amp{line-height:.7}}
+</style>
+<section class="band">
+<div class="wrap">
+<p class="lbl rv"><span class="en">THE BRIDE &amp; THE GROOM</span><span class="kn">ವಧು ಮತ್ತು ವರ</span></p>
+<h2 class="rv"><span class="en">Woven together</span><span class="kn">ಎರಡು ಕುಟುಂಬ, ಒಂದು ಸಂಭ್ರಮ</span></h2>
+<div class="pair">
+<div class="pc rv"><svg class="tb t" aria-hidden="true"><rect width="100%" height="20" fill="url(#templeD)"/></svg><svg class="tb b" aria-hidden="true"><rect width="100%" height="20" fill="url(#templeD)"/></svg><h3><span class="en">Veena</span><span class="kn">ಚಿ॥ಕು॥ಸೌ॥ ವೀಣಾ</span></h3><p class="dg">M.SC. (HORTI)</p><p><span class="en">daughter of<br>Smt. Girija &amp; Sri Shivanand B. Nandigavi</span><span class="kn">ಶ್ರೀಮತಿ ಗಿರಿಜಾ ಶ್ರೀ ಶಿವಾನಂದ ಬ. ನಂದಿಗಾವಿ<br>ಇವರ ಸುಪುತ್ರಿ</span></p></div>
+<span class="amp rv" aria-hidden="true">&amp;</span>
+<div class="pc rv"><svg class="tb t" aria-hidden="true"><rect width="100%" height="20" fill="url(#templeD)"/></svg><svg class="tb b" aria-hidden="true"><rect width="100%" height="20" fill="url(#templeD)"/></svg><h3><span class="en">Abhilash</span><span class="kn">ಚಿ॥ರಾ॥ ಅಭಿಲಾಷ</span></h3><p class="dg">M.SC. (AGRI)</p><p><span class="en">son of<br>Smt. Geetha &amp; Sri Rajappa Anveri</span><span class="kn">ಶ್ರೀಮತಿ ಗೀತಾ ಶ್ರೀ ರಾಜಪ್ಪ ಅನ್ವೇರಿ<br>ಇವರ ದ್ವಿತೀಯ ಸುಪುತ್ರ</span></p></div>
+</div>
+</div>
+</section>
+
+<!-- EVENTS -->
+<style>
+.events{color:var(--cream);overflow:hidden}
+.events>.bg{position:absolute;inset:0;width:100%;height:100%}
+.events .lbl{color:var(--zari2)}
+.events h2{color:var(--zari2)}
+.evs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
+.ev{padding:30px 18px 24px;background:var(--grn);border:3px solid var(--zari);border-radius:10px;box-shadow:inset 0 0 0 5px var(--grn),inset 0 0 0 6px rgba(246,217,138,.6)}
+.ev h3{margin:0;font:600 14px 'Cinzel',serif;letter-spacing:.24em;color:var(--zari2)}
+body.kn .ev h3{font:700 17px 'Noto Serif Kannada',serif;letter-spacing:0}
+.ev .day{margin:4px 0 0;font:400 84px/1 'Great Vibes',cursive;color:#fff8e6}
+.ev .mo{margin:0;font:600 13px 'Cinzel',serif;letter-spacing:.18em}
+body.kn .ev .mo{font:500 14px 'Noto Serif Kannada',serif;letter-spacing:0}
+.ev .tm{margin:10px 0 12px;font:italic 400 18px 'Lora',serif;color:#e6f2e9}
+body.kn .ev .tm{font:400 15px 'Noto Serif Kannada',serif}
+.ev a{display:inline-flex;align-items:center;min-height:44px;color:var(--zari2);font:600 12px 'Cinzel',serif;letter-spacing:.14em;text-decoration:none;border-bottom:1px solid rgba(246,217,138,.6)}
+body.kn .ev a{font:600 13px 'Noto Serif Kannada',serif;letter-spacing:0}
+.cd{display:flex;justify-content:center;margin-top:36px}
+.cd div{padding:0 clamp(12px,4vw,28px);border-left:1px solid rgba(246,217,138,.5)}
+.cd div:first-child{border-left:0}
+.cd b{display:block;font:500 clamp(32px,7vw,44px)/1.1 'Cinzel',serif;color:var(--zari2);font-variant-numeric:tabular-nums}
+.cd span{font:600 11px 'Cinzel','Noto Serif Kannada',serif;letter-spacing:.18em;color:#f7dbe5}
+body.kn .cd span{letter-spacing:0;font-size:12px}
+@media(max-width:620px){.evs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<svg class="bord" aria-hidden="true"><rect width="100%" height="34" fill="url(#temple)"/></svg>
+<section class="band events">
+<svg class="bg" aria-hidden="true"><rect width="100%" height="100%" fill="url(#butta)"/></svg>
+<div class="wrap">
+<p class="lbl rv"><span class="en">THE CELEBRATIONS</span><span class="kn">ಕಾರ್ಯಕ್ರಮಗಳು</span></p>
+<h2 class="rv"><span class="en">Save the dates</span><span class="kn">ದಿನಾಂಕಗಳು</span></h2>
+<div class="evs">
+<article class="ev rv">
+<h3><span class="en">RECEPTION</span><span class="kn">ಆರತಕ್ಷತೆ</span></h3>
+<p class="day">19</p>
+<p class="mo"><span class="en">DECEMBER · SATURDAY</span><span class="kn">ಡಿಸೆಂಬರ್ · ಶನಿವಾರ</span></p>
+<p class="tm"><span class="en">7:30 in the evening</span><span class="kn">ಸಂಜೆ 7:30ಕ್ಕೆ</span></p>
+<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reception%20%E2%80%93%20Veena%20%26%20Abhilash&amp;dates=20261219T140000Z/20261219T170000Z&amp;location=Shamanur%20Shivashankarappa%20Parvatamma%20Kalyana%20Mantapa%2C%20Hadadi%20Road%2C%20Davanagere"><span class="en">ADD TO CALENDAR</span><span class="kn">ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಸೇರಿಸಿ</span></a>
+</article>
+<article class="ev rv">
+<h3><span class="en">WEDDING</span><span class="kn">ಶುಭ ವಿವಾಹ</span></h3>
+<p class="day">20</p>
+<p class="mo"><span class="en">DECEMBER · SUNDAY</span><span class="kn">ಡಿಸೆಂಬರ್ · ಭಾನುವಾರ</span></p>
+<p class="tm"><span class="en">Muhurtham 12:30 noon · Abhijit Lagna</span><span class="kn">ಮಧ್ಯಾಹ್ನ 12:30 · ಅಭಿಜಿನ್ ಲಗ್ನ</span></p>
+<a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding%20%E2%80%93%20Veena%20%26%20Abhilash&amp;dates=20261220T070000Z/20261220T100000Z&amp;location=Shamanur%20Shivashankarappa%20Parvatamma%20Kalyana%20Mantapa%2C%20Hadadi%20Road%2C%20Davanagere"><span class="en">ADD TO CALENDAR</span><span class="kn">ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಸೇರಿಸಿ</span></a>
+</article>
+</div>
+<div class="cd rv" aria-label="Countdown to the muhurtham">
+<div><b id="cD">--</b><span class="en">DAYS</span><span class="kn">ದಿನ</span></div>
+<div><b id="cH">--</b><span class="en">HOURS</span><span class="kn">ಗಂಟೆ</span></div>
+<div><b id="cM">--</b><span class="en">MINUTES</span><span class="kn">ನಿಮಿಷ</span></div>
+<div><b id="cS">--</b><span class="en">SECONDS</span><span class="kn">ಸೆಕೆಂಡ್</span></div>
+</div>
+</div>
+</section>
+<svg class="bord" aria-hidden="true"><rect width="100%" height="34" fill="url(#templeD)"/></svg>
+
+<!-- VENUE -->
+<style>
+.venue .vn{margin:0 auto 6px;max-width:600px;font:500 clamp(24px,4.6vw,32px)/1.3 'Lora',serif;color:var(--mag);text-wrap:balance}
+body.kn .venue .vn{font:700 clamp(20px,4.4vw,27px)/1.6 'Noto Serif Kannada',serif}
+.venue p.a{margin:0 0 26px;font-style:italic;color:var(--soft)}
+body.kn .venue p.a{font-style:normal}
+.gp{display:block;margin:0 auto 14px}
+</style>
+<section class="band cream venue">
+<svg class="bg" aria-hidden="true"><rect width="100%" height="100%" fill="url(#buttaG)"/></svg>
+<div class="wrap rv">
+<svg class="gp" width="90" height="80" viewBox="0 0 90 80" aria-hidden="true"><g fill="#a3124c"><path d="M20 78 H70 V66 H20Z"/><path d="M26 66 H64 V54 H26Z"/><path d="M32 54 H58 V42 H32Z"/><path d="M38 42 H52 V30 H38Z"/><path d="M38 30 C38 20 52 20 52 30Z"/></g><g fill="#e8b84a"><rect x="41" y="68" width="8" height="10" rx="4"/><circle cx="45" cy="18" r="2.4"/><rect x="30" y="58" width="3" height="5"/><rect x="57" y="58" width="3" height="5"/></g><path d="M45 18 V10" stroke="#e8b84a" stroke-width="1.6"/><path d="M6 78 H84" stroke="#0f6e3a" stroke-width="2"/></svg>
+<p class="lbl"><span class="en">THE VENUE</span><span class="kn">ವಿವಾಹ ಸ್ಥಳ</span></p>
+<p class="vn"><span class="en">Shamanur Shivashankarappa Parvatamma Kalyana Mantapa</span><span class="kn">ಶಾಮನೂರ ಶಿವಶಂಕರಪ್ಪ ಪಾರ್ವತಮ್ಮ ಕಲ್ಯಾಣ ಮಂಟಪ</span></p>
+<p class="a"><span class="en">Hadadi Road, Davanagere</span><span class="kn">ಹದಡಿ ರಸ್ತೆ, ದಾವಣಗೆರೆ</span></p>
+<a class="btn fill" href="https://www.google.com/maps/search/?api=1&amp;query=14.4465523%2C75.9196288&amp;query_place_id=ChIJ9S-Mg2slujsRUDd4Qk2fwn8"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span class="en">GET DIRECTIONS</span><span class="kn">ದಾರಿ ತೋರಿಸಿ</span></a>
+</div>
+</section>
+
+<!-- INVITED BY -->
+<style>
+.hosts{background:var(--cream2)}
+.hosts ul{list-style:none;margin:6px 0 0;padding:0;font-size:20px;line-height:1.9;color:var(--mag)}
+body.kn .hosts ul{font-size:16px;line-height:2.1}
+.hosts .fam{margin:0;font-style:italic;color:var(--soft)}
+.close{font:400 clamp(40px,7vw,52px)/1.2 'Great Vibes',cursive;color:var(--grn);margin:18px 0 26px}
+body.kn .close{font:700 18px/1.8 'Noto Serif Kannada',serif}
+.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.thx{min-height:30px;margin:16px 0 0;font:italic 400 18px 'Lora','Noto Serif Kannada',serif;color:var(--mag)}
+footer{position:relative;padding:58px 20px 30px;text-align:center;font:600 11px 'Cinzel','Noto Serif Kannada',serif;letter-spacing:.24em;color:var(--zari2);background:var(--mag)}
+footer svg{position:absolute;top:0;left:0;width:100%;height:34px}
+</style>
+<section class="band hosts">
+<div class="wrap rv">
+<p class="lbl"><span class="en">INVITED WITH LOVE BY</span><span class="kn">ತಮ್ಮ ಆಗಮನಾಭಿಲಾಷಿಗಳು</span></p>
+<ul class="en"><li>Smt. Girija &amp; Sri Shivanand B. Nandigavi</li><li>Smt. Manjula &amp; Sri Shanmukha B. Nandigavi</li></ul>
+<p class="fam en">Nandigavi Family, Relatives and Friends</p>
+<ul class="kn"><li>ಶ್ರೀಮತಿ ಗಿರಿಜಾ ಶ್ರೀ ಶಿವಾನಂದ ಬ. ನಂದಿಗಾವಿ</li><li>ಶ್ರೀಮತಿ ಮಂಜುಳಾ ಶ್ರೀ ಷಣ್ಮುಖ ಬ. ನಂದಿಗಾವಿ</li><li>ಶ್ರೀಮತಿ ಗೀತಾ ಶ್ರೀ ರಾಜಪ್ಪ ಅನ್ವೇರಿ</li></ul>
+<p class="close"><span class="en">Do come and bless the couple</span><span class="kn">ತಾವು ಕುಟುಂಬ ಸಮೇತರಾಗಿ ಆಗಮಿಸಿ ನವದಂಪತಿಗಳನ್ನು ಆಶೀರ್ವದಿಸಬೇಕಾಗಿ ವಿನಂತಿ</span></p>
+<div class="acts">
+<button class="btn" type="button" id="bless"><span class="en">SHOWER MALLIGE</span><span class="kn">ಮಲ್ಲಿಗೆ ಹೂ ಹಾಕಿ</span></button>
+<a class="btn fill" id="wa" href="#"><span class="en">SHARE ON WHATSAPP</span><span class="kn">ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಹಂಚಿ</span></a>
+</div>
+<p class="thx" id="thx" aria-live="polite"></p>
+</div>
+</section>
+<footer><svg aria-hidden="true"><rect width="100%" height="34" fill="url(#templeD)"/></svg><span class="en">WITH LOVE · NANDIGAVI FAMILY</span><span class="kn">ಪ್ರೀತಿಯಿಂದ · ನಂದಿಗಾವಿ ಕುಟುಂಬ</span></footer>
+
+<script>
+{
+const LINK = 'https://3n-cryp7.github.io/Invitation/';
+
+const $ = (id) => document.getElementById(id);
+const body = document.body;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isKn = () => body.classList.contains('kn');
+
+// soft chime
+let ac = null;
+const chime = (f = 784) => {
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    const t = ac.currentTime;
+    [1, 2.5, 4.2].forEach((m, i) => {
+      const o = ac.createOscillator(), g = ac.createGain();
+      o.type = 'sine'; o.frequency.value = f * m;
+      g.gain.setValueAtTime(.08 / (i + 1), t);
+      g.gain.exponentialRampToValueAtTime(.0001, t + 2.6 / (i + 1));
+      o.connect(g).connect(ac.destination); o.start(t); o.stop(t + 2.8);
+    });
+  } catch (e) {}
+};
+
+// jasmine (mallige) and marigold
+const fx = $('fx');
+function flowers(n = 40, jasmine = .6) {
+  if (reduce) return;
+  const W = innerWidth, H = innerHeight;
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement('span');
+    const j = Math.random() < jasmine, z = j ? 9 + Math.random() * 5 : 11 + Math.random() * 6;
+    s.style.cssText = j
+      ? `position:absolute;left:${Math.random() * W}px;top:-24px;width:${z}px;height:${z}px;border-radius:50%;background:radial-gradient(circle,#fff7c8 0 22%,#ffffff 24% 100%);box-shadow:0 0 0 1px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.15)`
+      : `position:absolute;left:${Math.random() * W}px;top:-24px;width:${z}px;height:${z}px;border-radius:50%;background:radial-gradient(circle,#f6c343 0 30%,#f08a1a 32% 100%);box-shadow:0 1px 2px rgba(0,0,0,.15)`;
+    fx.appendChild(s);
+    const sw = (Math.random() - .5) * 180, dur = 3600 + Math.random() * 2600;
+    const a = s.animate([{ transform: 'translate(0,0) rotate(0)' }, { transform: `translate(${sw * .5}px,${H * .5}px) rotate(160deg)`, offset: .5 }, { transform: `translate(${sw}px,${H + 40}px) rotate(320deg)` }], { duration: dur, delay: Math.random() * 800, easing: 'ease-in-out', fill: 'both' });
+    a.onfinish = () => s.remove();
+  }
+}
+
+// unfold the silk
+const unfold = () => {
+  $('fold').classList.add('open');
+  body.classList.remove('folded'); body.classList.add('opened');
+  chime(660); flowers(36, .5);
+  setTimeout(() => { $('fold').hidden = true; }, 1800);
+};
+$('open').addEventListener('click', unfold);
+
+// reveal on scroll
+const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll('.rv').forEach((r) => io.observe(r));
+
+// countdown
+const target = new Date('2026-12-20T12:30:00+05:30').getTime();
+const pad = (n) => String(n).padStart(2, '0');
+const tick = () => {
+  let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+  $('cD').textContent = Math.floor(s / 86400); s %= 86400;
+  $('cH').textContent = pad(Math.floor(s / 3600)); s %= 3600;
+  $('cM').textContent = pad(Math.floor(s / 60)); $('cS').textContent = pad(s % 60);
+};
+tick(); const timer = setInterval(tick, 1000);
+
+// mallige shower
+$('bless').addEventListener('click', () => {
+  flowers(70, .8); chime(880);
+  $('thx').textContent = isKn() ? 'ತಮ್ಮ ಆಶೀರ್ವಾದಕ್ಕೆ ಧನ್ಯವಾದಗಳು' : 'Thank you for your blessings';
+});
+
+// WhatsApp
+const msgEn = 'With the blessings of our elders, we warmly invite you and your family to the wedding of Veena with Abhilash.\n\nReception: Sat, 19 Dec 2026, 7:30 PM\nWedding: Sun, 20 Dec 2026, Muhurtham 12:30 PM\nVenue: Shamanur Shivashankarappa Parvatamma Kalyana Mantapa, Hadadi Road, Davanagere\n\n— Nandigavi Family';
+const msgKn = 'ಹಿರಿಯರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ ಚಿ॥ಕು॥ಸೌ॥ ವೀಣಾ ಜೊತೆ ಚಿ॥ರಾ॥ ಅಭಿಲಾಷ ಇವರ ವಿವಾಹ ಮಹೋತ್ಸವಕ್ಕೆ ತಮ್ಮನ್ನು ಕುಟುಂಬ ಸಮೇತ ಆಮಂತ್ರಿಸುತ್ತೇವೆ.\n\nಆರತಕ್ಷತೆ: 19-12-2026 ಶನಿವಾರ ಸಂಜೆ 7:30\nವಿವಾಹ: 20-12-2026 ಭಾನುವಾರ ಮಧ್ಯಾಹ್ನ 12:30\nಸ್ಥಳ: ಶಾಮನೂರ ಶಿವಶಂಕರಪ್ಪ ಪಾರ್ವತಮ್ಮ ಕಲ್ಯಾಣ ಮಂಟಪ, ಹದಡಿ ರಸ್ತೆ, ದಾವಣಗೆರೆ\n\n— ನಂದಿಗಾವಿ ಕುಟುಂಬ';
+const setWa = () => {
+  const text = (isKn() ? msgKn : msgEn) + (LINK ? '\n\n' + LINK : '');
+  $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(text);
+};
+
+const setLang = (kn) => {
+  body.classList.toggle('kn', kn);
+  document.documentElement.lang = kn ? 'kn' : 'en';
+  $('bEn').setAttribute('aria-pressed', String(!kn));
+  $('bKn').setAttribute('aria-pressed', String(kn));
+  try { localStorage.setItem('inviteLang', kn ? 'kn' : 'en'); } catch (e) {}
+  setWa(); $('thx').textContent = '';
+};
+$('bEn').addEventListener('click', () => setLang(false));
+$('bKn').addEventListener('click', () => setLang(true));
+let saved = 'en';
+try { saved = localStorage.getItem('inviteLang') || 'en'; } catch (e) {}
+setLang(saved === 'kn');
+}
+</script>
+</body>
+</html>
